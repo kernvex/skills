@@ -43,4 +43,4 @@ Fetch `captions_source_url` (WebVTT, timestamped — preferred) with `curl -sL` 
 ## Errors
 
 - `GenericError` in the response: report its message (typically a private or password-protected video — out of v1 scope).
-- Both URLs null: the video has no transcript — fall back to the mlx-whisper branch in `SKILL.md` step 3.
+- Both URLs null: the video has no transcript — fall back to the on-device branch in `SKILL.md` step 3.
